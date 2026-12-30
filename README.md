@@ -8,6 +8,34 @@ Red P → Green P → Full licence**.
 
 > **Synthetic data only.** Every name, amount and ID in this repo is made up.
 
+## Screenshots
+
+Screenshots use sample data.
+
+**Review queue: cases held for a person**
+
+![Review queue: cases held for a person](docs/screenshots/review-queue.png)
+
+**Agents and their licences**
+
+![Agents and their licences](docs/screenshots/agents.png)
+
+**All applications**
+
+![All applications](docs/screenshots/applications.png)
+
+**Suggested improvements**
+
+![Suggested improvements](docs/screenshots/improvements.png)
+
+**Loan application form**
+
+![Loan application form](docs/screenshots/loan-form.png)
+
+## Demo
+
+[Watch the short demo video](docs/screenshots/demo.mp4)
+
 ## Quick start
 
 ```bash
