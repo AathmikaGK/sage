@@ -1,5 +1,15 @@
 # AgentLens: AI agents earn the right to work alone
 
+AgentLens watches a bank's AI loan agents and holds risky cases for a person to check.
+
+## Demo
+
+![Demo](docs/screenshots/demo.gif)
+
+[Download the video (MP4)](docs/screenshots/demo.mp4)
+
+## Overview
+
 Westpac Hackathon 2026 ("AI and what it means for banking"). AgentLens records
 every action an AI agent takes, checks it with process mining and rules, holds
 risky cases before harm is done, explains them in plain English, and licenses
@@ -31,12 +41,6 @@ Screenshots use sample data.
 **Loan application form**
 
 ![Loan application form](docs/screenshots/loan-form.png)
-
-## Demo
-
-![Demo](docs/screenshots/demo.gif)
-
-[Download the video (MP4)](docs/screenshots/demo.mp4)
 
 ## Quick start
 
